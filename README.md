@@ -1,6 +1,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=wow-addon-butterquesttracker)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=wow-addon-butterquesttracker)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=wow-addon-butterquesttracker)
 <!-- links:end -->
 
 ![Game Version](https://img.shields.io/badge/Game%20Version-1.13.5-informational)
@@ -50,3 +51,5 @@ Open the BQT Settings menu (`/bqt`) > Filters & Sorting (Tab) > Reset Tracking O
 ## Bugs or Feature requests
 
 If you find any bugs or problems please post them to the GitHub issue tracker.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=wow-addon-butterquesttracker).
